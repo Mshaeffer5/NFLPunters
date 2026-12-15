@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Archivo Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #191919;
+    background: #f5f6f3;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  :focus-visible {
+    outline: 2px solid #2d6a4d;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer base {
+  /* grid children may shrink below their content width; wide tables then scroll inside their own panel */
+  main .grid > * {
+    min-width: 0;
+  }
+}
+
+@layer components {
+  /* Condensed display face: same family, narrow width — reads like a stadium scoreboard */
+  .display {
+    font-stretch: 66%;
+    font-weight: 750;
+    letter-spacing: -0.005em;
+    line-height: 1.02;
+  }
+  .display-md {
+    font-stretch: 78%;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+  .prose-p p + p {
+    margin-top: 0.85rem;
+  }
+  .prose-p p,
+  .prose-p li {
+    max-width: 72ch;
+  }
+  .link {
+    color: #1e4b36;
+    text-decoration: underline;
+    text-decoration-color: rgba(45, 106, 77, 0.4);
+    text-underline-offset: 3px;
+  }
+  .link:hover {
+    text-decoration-color: #2d6a4d;
+  }
+  .term {
+    border-bottom: 1px dotted #6b716d;
+    cursor: help;
+  }
+  .panel {
+    background: #fff;
+    border: 1px solid #e1e4e0;
+    border-radius: 6px;
+  }
+  .codeblock {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    white-space: pre;
+    overflow-x: auto;
+    background: #f5f6f3;
+    border: 1px solid #e1e4e0;
+    border-radius: 4px;
+    padding: 12px 14px;
+  }
+}
+
+/* recharts text inherits the UI face */
+.recharts-text,
+.recharts-legend-item-text {
+  font-family: "Archivo Variable", system-ui, sans-serif;
+}

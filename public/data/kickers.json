@@ -1,0 +1,33 @@
+{
+ "n_fg": 5352,
+ "make_rate": 0.851270553064275,
+ "epa_made": 0.4638593591731479,
+ "epa_miss": -2.5173312510922385,
+ "sigma_d": 1.170566097956045,
+ "var_obs": 0.06692241003288496,
+ "noise": 0.04749680100453632,
+ "sigma0": 0.13937578350756863,
+ "att_per_team": 33.45,
+ "yty_r": 0.007444980018700885,
+ "yty_n": 106,
+ "n_seasons": 164,
+ "above_avg": 3.144552126076935,
+ "very_good": 5.974747131352195,
+ "great": 7.668504922738939,
+ "model_text": "Y (7,4)                 Constant        dist       dist2\nCoefficients            0.291466   -0.018521    0.000275\nStd error               0.215531    0.011329    0.000142\np-value                    17.6%       10.2%        5.2%\nR-sqr                   0.001591\nNumber valid obs            5352\nTotal obs                   5352",
+ "logit_text": "Y (7,3)                 Constant        dist\nCoefficients              6.0946     -0.1007\nStd error                 0.2177      0.0046\np-value                     0.0%        0.0%\nLog-likelihood        -1945.8955\nNumber valid obs            5352\nTotal obs                   5352",
+ "wins": {
+  "points_per_win": 36.19685409985004,
+  "coef": [
+   8.49375,
+   0.02762671024508019
+  ],
+  "se": [
+   0.11181172474632436,
+   0.00109990710489958
+  ],
+  "r2": 0.7997158949012919,
+  "n": 160,
+  "text": "Y (7,3)                 Constant  point_diff\nCoefficients             8.49375     0.02763\nStd error                0.11181     0.00110\np-value                     0.0%        0.0%\nR-sqr                    0.79972\nNumber valid obs             160\nTotal obs                    160"
+ }
+}
